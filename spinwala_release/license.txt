@@ -1,0 +1,11 @@
+License Agreement - SpinWala
+
+You are allowed to use this script in one project / domain per license.
+
+You are NOT allowed to:
+- Resell or redistribute the source code as-is
+- Claim the script as your own without significant changes
+- Share the script in any free download websites
+
+Copyright (c) 2025 SpinWala
+All rights reserved.

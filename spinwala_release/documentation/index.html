@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SpinWala – Documentation</title>
+<meta charset="utf-8">
+<style>
+body { font-family: Arial, sans-serif; line-height: 1.6; padding: 20px; max-width: 900px; margin: 0 auto; }
+h1 { color: #0ea5e9; }
+code { background: #eee; padding: 2px 5px; border-radius: 4px; }
+pre { background: #111827; color:#e5e7eb; padding:10px; border-radius:6px; overflow:auto; }
+ul { margin-left:18px; }
+</style>
+</head>
+<body>
+
+<h1>SpinWala – Installation Guide</h1>
+<p>Thank you for using <strong>SpinWala</strong>. Follow these steps to install the script.</p>
+
+<h2>1. Requirements</h2>
+<ul>
+<li>PHP 8.0 or higher</li>
+<li>MySQL Database</li>
+<li>Composer</li>
+<li>Apache / Nginx server</li>
+</ul>
+
+<h2>2. Upload Files</h2>
+<p>Upload all files from the <code>source-code</code> folder to your hosting. Normally you will upload inside your project root (for example: <code>public_html/</code>).</p>
+
+<h2>3. Create Database</h2>
+<ul>
+<li>Create a new MySQL database.</li>
+<li>Save the database name, username and password.</li>
+</ul>
+
+<h2>4. Configure .env</h2>
+<p>Copy <code>.env.example</code> to <code>.env</code> and update database settings:</p>
+
+<pre>
+DB_DATABASE=spinwala
+DB_USERNAME=root
+DB_PASSWORD=your_password
+</pre>
+
+<h2>5. Install Dependencies</h2>
+<p>From the project root, run:</p>
+
+<pre>
+composer install
+php artisan key:generate
+php artisan migrate --seed
+</pre>
+
+<h2>6. Run the Application (Local)</h2>
+<pre>
+php artisan serve
+</pre>
+<p>Then open: <code>http://127.0.0.1:8000</code></p>
+
+<h2>7. Admin Login</h2>
+<p>Default admin:</p>
+<ul>
+<li>Email: <strong>freelancermehedi400@gmail.com</strong></li>
+<li>Password: <strong>123456</strong> (or whatever you set)</li>
+</ul>
+
+<h2>8. Main Features</h2>
+<ul>
+<li>Daily spin system with configurable limits</li>
+<li>Coin wallet per user</li>
+<li>Deposit request system</li>
+<li>Withdrawal request system</li>
+<li>Admin dashboard with stats</li>
+<li>Game settings (spins per day, rewards, min withdraw, etc.)</li>
+<li>Leaderboard – top players by coins</li>
+<li>Fully mobile-friendly UI</li>
+</ul>
+
+<h2>9. Folder Structure (source-code)</h2>
+<ul>
+<li><code>app/</code> – Controllers, Models, etc.</li>
+<li><code>resources/views/</code> – Blade templates (spin page, admin pages, deposit/withdraw, auth)</li>
+<li><code>routes/web.php</code> – Frontend & admin routes</li>
+<li><code>database/migrations</code> – All tables (users, deposits, withdrawals, game_settings, wallet_transactions, etc.)</li>
+</ul>
+
+<h2>10. Support</h2>
+<p>If you have any issues with installation or configuration, please contact the author with your purchase code and a clear description.</p>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+SpinWala - Changelog
+
+v1.0.0 - First Release
+- Laravel based spin & earn game
+- Daily spins with coin rewards
+- Deposit / Withdraw modules
+- Admin dashboard with stats
+- Game settings (spins per day, rewards, min withdraw)
+- Leaderboard for top users
+- Mobile-friendly front-end
